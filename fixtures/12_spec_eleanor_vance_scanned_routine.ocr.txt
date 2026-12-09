@@ -1,0 +1,12 @@
+Document Type: Specialist Letter
+Clinic: Carlton Eye Specialists
+Specialist: Dr. L. Foster
+To: Dr. Sarah Chen
+Subject: Diabetic Retinopathy Screen
+Patient Name: Eleanor Vance
+DOB: 1968-04-12
+Medicare: 2950123451
+
+Dear Dr. Chen,
+Fundoscopy shows no diabetic retinopathy. Intraocular pressures normal.
+Routine review in 12 months.

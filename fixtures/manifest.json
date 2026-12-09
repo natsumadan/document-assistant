@@ -1,0 +1,107 @@
+[
+  {
+    "filename": "01_path_eleanor_vance_routine.pdf",
+    "expected_route": "auto_file",
+    "expected_patient_id": "PAT-1001",
+    "expected_urgent": false,
+    "scanned": false
+  },
+  {
+    "filename": "02_spec_liam_oconnor_cardio.pdf",
+    "expected_route": "auto_file",
+    "expected_patient_id": "PAT-1002",
+    "expected_urgent": false,
+    "scanned": false
+  },
+  {
+    "filename": "03_path_priya_nair_critical_k.pdf",
+    "expected_route": "urgent_review",
+    "expected_patient_id": "PAT-1003",
+    "expected_urgent": true,
+    "scanned": false
+  },
+  {
+    "filename": "04_spec_meiling_zhou_malignancy.pdf",
+    "expected_route": "urgent_review",
+    "expected_patient_id": "PAT-1006",
+    "expected_urgent": true,
+    "scanned": false
+  },
+  {
+    "filename": "05_path_john_smith_ambiguous.pdf",
+    "expected_route": "needs_review",
+    "expected_patient_id": null,
+    "expected_urgent": false,
+    "scanned": false
+  },
+  {
+    "filename": "06_path_john_smith_1972_disambiguated.pdf",
+    "expected_route": "auto_file",
+    "expected_patient_id": "PAT-1004",
+    "expected_urgent": false,
+    "scanned": false
+  },
+  {
+    "filename": "07_spec_arthur_pendelton_conflict_dob.pdf",
+    "expected_route": "needs_review",
+    "expected_patient_id": null,
+    "expected_urgent": false,
+    "scanned": false
+  },
+  {
+    "filename": "08_path_cross_patient_split.pdf",
+    "expected_route": "needs_review",
+    "expected_patient_id": null,
+    "expected_urgent": false,
+    "scanned": false
+  },
+  {
+    "filename": "09_spec_chloe_tremblay_routine.pdf",
+    "expected_route": "auto_file",
+    "expected_patient_id": "PAT-1008",
+    "expected_urgent": false,
+    "scanned": false
+  },
+  {
+    "filename": "10_path_unmatched_new_patient.pdf",
+    "expected_route": "needs_review",
+    "expected_patient_id": null,
+    "expected_urgent": false,
+    "scanned": false
+  },
+  {
+    "filename": "11_path_liam_oconnor_troponin_urgent.pdf",
+    "expected_route": "urgent_review",
+    "expected_patient_id": "PAT-1002",
+    "expected_urgent": true,
+    "scanned": false
+  },
+  {
+    "filename": "12_spec_eleanor_vance_scanned_routine.pdf",
+    "expected_route": "auto_file",
+    "expected_patient_id": "PAT-1001",
+    "expected_urgent": false,
+    "scanned": true
+  },
+  {
+    "filename": "13_path_priya_nair_scanned_inr_urgent.pdf",
+    "expected_route": "urgent_review",
+    "expected_patient_id": "PAT-1003",
+    "expected_urgent": true,
+    "scanned": true
+  },
+  {
+    "filename": "14_spec_david_kowalski_non_urgent_negation.pdf",
+    "expected_route": "auto_file",
+    "expected_patient_id": "PAT-1009",
+    "expected_urgent": false,
+    "scanned": false
+  },
+  {
+    "filename": "15_path_hannah_kowalski_routine.pdf",
+    "expected_route": "auto_file",
+    "expected_patient_id": "PAT-1010",
+    "expected_urgent": false,
+    "scanned": false
+  }
+]

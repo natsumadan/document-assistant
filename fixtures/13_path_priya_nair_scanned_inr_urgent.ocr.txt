@@ -1,0 +1,11 @@
+Document Type: Pathology
+Lab: Fitzroy Haematology
+Pathologist: Dr. D. Okafor
+To: Dr. Sarah Chen
+Subject: Coagulation Profile - PANIC VALUE
+Patient Name: Priya Nair
+DOB: 1985-07-22
+Medicare: 4098765431
+
+PANIC VALUE: INR: 6.2 (Ref: 2.0 - 3.0)
+Advise same-day review and withhold warfarin pending GP assessment.
